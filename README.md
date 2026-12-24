@@ -23,7 +23,7 @@
 
 <div align="center">
   <h3>
-      StudyVault is a modern Android app that helps students organize subjects, chapters, screenshots, and PDFs in one place. This repository hosts the **official APK           releases** of StudyVault.
+      StudyVault is a modern Android app that helps students organize subjects, chapters, screenshots, and PDFs in one place. This repository hosts the official APK           releases of StudyVault.
   </h3>
 </div>
 
